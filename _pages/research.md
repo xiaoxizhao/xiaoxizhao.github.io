@@ -11,17 +11,17 @@ author_profile: true
 ### Peer-reviewed papers
 \*Denotes authors listed in alphabetical order
 
-\*Munnich, Elizabeth L., Michael R. Richards, Christopher M. Whaley, and Xiaoxi Zhao. (2026). "[Raising the Stakes - Physician Facility Investments and Provider Agency](http://xiaoxizhao.github.io/files/AER_forthcoming.pdf)."  *American Economic Review*, 116(2), 502-534.
+\*Munnich, Elizabeth L., Michael R. Richards, Christopher M. Whaley, and Xiaoxi Zhao (2026). "[Raising the Stakes - Physician Facility Investments and Provider Agency](http://xiaoxizhao.github.io/files/AER_forthcoming.pdf)."  *American Economic Review*, 116(2), 502-534.
 
-Zhao, Xiaoxi, Nandita Radhakrishnan, Cheryl L. Damberg, Michael R. Richards, and Christopher M. Whaley. "[Insurers’ Acquisition Of Ambulatory Surgery Centers Was Not Associated With Changes In Performance, 2013–21](https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2025.01623?casa_token=Gdv9sYTp9XMAAAAA%3AA-aS04O-Tv175dLMVyTiMIU--Ge5sug3h_auM7ouAgPTbqRRjGS6TvTU66OEhwl3tPinpME3AaA)." *Health Affairs* 45, no. 9 (2026): 994-1001.
+Zhao, Xiaoxi, Nandita Radhakrishnan, Cheryl L. Damberg, Michael R. Richards, and Christopher M. Whaley (2026). "[Insurers’ Acquisition Of Ambulatory Surgery Centers Was Not Associated With Changes In Performance, 2013–21](https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2025.01623?casa_token=Gdv9sYTp9XMAAAAA%3AA-aS04O-Tv175dLMVyTiMIU--Ge5sug3h_auM7ouAgPTbqRRjGS6TvTU66OEhwl3tPinpME3AaA)." *Health Affairs* 45, no. 9 : 994-1001.
 
-Rancaño, Katherine M., Xiaoxi Zhao, Elizabeth Munnich, Christopher Whaley, Jessica Y. Lee, and Ashley M. Kranz. "[Dental Surgeries in Hospitals and Surgery Centers for Children With Developmental Disabilities](https://publications.aap.org/hospitalpediatrics/article/16/5/419/207199/Dental-Surgeries-in-Hospitals-and-Surgery-Centers)." *Hospital Pediatrics* 16, no. 5 (2026): 419-426.
+Rancaño, Katherine M., Xiaoxi Zhao, Elizabeth Munnich, Christopher Whaley, Jessica Y. Lee, and Ashley M. Kranz (2026) "[Dental Surgeries in Hospitals and Surgery Centers for Children With Developmental Disabilities](https://publications.aap.org/hospitalpediatrics/article/16/5/419/207199/Dental-Surgeries-in-Hospitals-and-Surgery-Centers)." *Hospital Pediatrics* 16, no. 5 : 419-426.
 
 Kranz, A. M., Rancaño, K. M., Zhao, X., Munnich, E., Whaley, C., & Lee, J. Y. (2026). "[Outcomes of Pediatric Surgeries for Dental Caries by Site of Care and Race and Ethnicity in the United States](https://www.ingentaconnect.com/contentone/aapd/pd/2026/00000048/00000005/art00009)." Pediatric Dentistry, 48(5), 365-374.
 
-Levin, Jonathan S., Xiaoxi Zhao, and Christopher Whaley. (2025). "[Impact of hospital-physician vertical integration on physician-administered drug spending and utilization](https://onlinelibrary.wiley.com/doi/abs/10.1002/hec.4909)." *Health Economics*, 34(2), 345-367.
+Levin, Jonathan S., Xiaoxi Zhao, and Christopher Whaley (2025). "[Impact of hospital-physician vertical integration on physician-administered drug spending and utilization](https://onlinelibrary.wiley.com/doi/abs/10.1002/hec.4909)." *Health Economics*, 34(2), 345-367.
 
-Kranz, Ashley M., Xiaoxi Zhao, Elizabeth Munnich, Jessica Y. Lee, and Christopher Whaley. (2025). "[Medicaid Payments and Outcomes for Pediatric Dental Surgical Procedures by Site of Care](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2839928)." *JAMA Network Open*, 8(10), e2537081-e2537081.
+Kranz, Ashley M., Xiaoxi Zhao, Elizabeth Munnich, Jessica Y. Lee, and Christopher Whaley (2025). "[Medicaid Payments and Outcomes for Pediatric Dental Surgical Procedures by Site of Care](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2839928)." *JAMA Network Open*, 8(10), e2537081-e2537081.
 
 Zhao, Xiaoxi, Christopher M. Whaley, Elizabeth L. Munnich, Jessica Y. Lee, and Ashley M. Kranz (2025). "[Pricing and Insurance Networks in Outpatient Surgery Markets](https://www.ajmc.com/view/pricing-and-insurance-networks-in-outpatient-surgery-markets)." *American Journal of Managed Care*, 31, no. 10 (2025): 571-574.
 
